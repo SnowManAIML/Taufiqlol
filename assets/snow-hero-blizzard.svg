@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Snow — Anonymous Arctic OLED Hero Banner">
+  <defs>
+    <circle id="flakeS" r="1.4" fill="#E0F2FE"/>
+    <circle id="flakeM" r="2.3" fill="#F0F9FF"/>
+    <circle id="flakeL" r="3.4" fill="#FFFFFF" filter="url(#snowGlow)"/>
+
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#02040A"/>
+      <stop offset="55%" stop-color="#050C18"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+
+    <linearGradient id="auroraA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="56%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="82%" stop-color="#818CF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="auroraB" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7DD3FC" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="mtnBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2644"/>
+      <stop offset="100%" stop-color="#050C18"/>
+    </linearGradient>
+
+    <linearGradient id="mtnMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A1A30"/>
+      <stop offset="100%" stop-color="#030710"/>
+    </linearGradient>
+
+    <linearGradient id="mtnFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06101E"/>
+      <stop offset="100%" stop-color="#02040A"/>
+    </linearGradient>
+
+    <linearGradient id="ridgeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192E" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#050B16" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <filter id="auroraBlur" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+
+    <filter id="snowGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="titleGlow" x="-15%" y="-35%" width="130%" height="170%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.22  0 0 0 0 0.74  0 0 0 0 0.97  0 0 0 0.45 0" in="blur" result="ice"/>
+      <feMerge>
+        <feMergeNode in="ice"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1200" height="440" rx="18" ry="18"/>
+    </clipPath>
+
+    <clipPath id="termTypeClip">
+      <rect x="330" y="220" height="30" width="540">
+        <animate attributeName="width" values="0;540;540;540" keyTimes="0;0.38;0.92;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .aurora-a { animation: auroraDriftA 14s ease-in-out infinite alternate; }
+    .aurora-b { animation: auroraDriftB 19s ease-in-out infinite alternate; }
+    .star { animation: starTwinkle 4s ease-in-out infinite alternate; }
+    .pulse-dot { animation: dotPulse 2.2s ease-in-out infinite; }
+    .blink-cur { animation: curBlink 1.1s steps(2, start) infinite; }
+    .s-far { animation: fallFar linear infinite; }
+    .s-mid { animation: fallMid linear infinite; }
+    .s-near { animation: fallNear linear infinite; }
+
+    @keyframes auroraDriftA {
+      0% { transform: translate(-28px, 0px) scaleY(1); opacity: 0.75; }
+      50% { transform: translate(22px, -10px) scaleY(1.08); opacity: 1; }
+      100% { transform: translate(45px, 6px) scaleY(0.95); opacity: 0.82; }
+    }
+    @keyframes auroraDriftB {
+      0% { transform: translate(32px, 5px); opacity: 0.65; }
+      100% { transform: translate(-36px, -8px); opacity: 0.95; }
+    }
+    @keyframes starTwinkle { 0% { opacity: 0.2; } 100% { opacity: 0.92; } }
+    @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes curBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes fallFar {
+      0% { transform: translate(0px, -40px); }
+      50% { transform: translate(18px, 220px); }
+      100% { transform: translate(34px, 480px); }
+    }
+    @keyframes fallMid {
+      0% { transform: translate(0px, -45px); }
+      50% { transform: translate(-22px, 225px); }
+      100% { transform: translate(16px, 485px); }
+    }
+    @keyframes fallNear {
+      0% { transform: translate(0px, -50px); }
+      50% { transform: translate(28px, 230px); }
+      100% { transform: translate(-14px, 490px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .aurora-a, .aurora-b, .star, .pulse-dot, .blink-cur, .s-far, .s-mid, .s-near { animation: none !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="440" fill="url(#skyGrad)"/>
+
+    <!-- Subtle OLED corner dot-matrix -->
+    <g opacity="0.08" fill="#7DD3FC">
+      <circle cx="36" cy="36" r="1.2"/><circle cx="56" cy="36" r="1.2"/><circle cx="76" cy="36" r="1.2"/>
+      <circle cx="36" cy="56" r="1.2"/><circle cx="56" cy="56" r="1.2"/>
+      <circle cx="1124" cy="36" r="1.2"/><circle cx="1144" cy="36" r="1.2"/><circle cx="1164" cy="36" r="1.2"/>
+      <circle cx="1144" cy="56" r="1.2"/><circle cx="1164" cy="56" r="1.2"/>
+    </g>
+
+    <circle class="star" cx="761.2" cy="20.2" r="0.89" fill="#BAE6FD" style="animation-duration:3.22s;animation-delay:2.95s;"/>
+    <circle class="star" cx="804.3" cy="166.8" r="0.76" fill="#BAE6FD" style="animation-duration:3.78s;animation-delay:0.12s;"/>
+    <circle class="star" cx="274.7" cy="101.4" r="0.72" fill="#BAE6FD" style="animation-duration:3.16s;animation-delay:2.6s;"/>
+    <circle class="star" cx="652.0" cy="53.3" r="1.11" fill="#BAE6FD" style="animation-duration:4.87s;animation-delay:0.03s;"/>
+    <circle class="star" cx="953.5" cy="134.0" r="0.94" fill="#BAE6FD" style="animation-duration:3.04s;animation-delay:3.83s;"/>
+    <circle class="star" cx="411.1" cy="31.7" r="0.77" fill="#BAE6FD" style="animation-duration:4.97s;animation-delay:2.41s;"/>
+    <circle class="star" cx="955.0" cy="139.3" r="1.08" fill="#BAE6FD" style="animation-duration:5.32s;animation-delay:1.51s;"/>
+    <circle class="star" cx="660.2" cy="156.2" r="1.13" fill="#BAE6FD" style="animation-duration:5.01s;animation-delay:2.31s;"/>
+    <circle class="star" cx="836.5" cy="23.7" r="0.86" fill="#BAE6FD" style="animation-duration:3.41s;animation-delay:0.32s;"/>
+    <circle class="star" cx="291.1" cy="33.1" r="0.89" fill="#BAE6FD" style="animation-duration:4.38s;animation-delay:1.46s;"/>
+    <circle class="star" cx="449.9" cy="51.4" r="0.89" fill="#BAE6FD" style="animation-duration:5.22s;animation-delay:2.59s;"/>
+    <circle class="star" cx="726.2" cy="44.9" r="1.21" fill="#BAE6FD" style="animation-duration:3.06s;animation-delay:1.52s;"/>
+    <circle class="star" cx="1165.9" cy="124.2" r="1.09" fill="#BAE6FD" style="animation-duration:4.52s;animation-delay:3.37s;"/>
+    <circle class="star" cx="919.1" cy="54.7" r="0.72" fill="#BAE6FD" style="animation-duration:3.48s;animation-delay:1.07s;"/>
+    <circle class="star" cx="265.9" cy="175.4" r="1.31" fill="#BAE6FD" style="animation-duration:3.48s;animation-delay:2.62s;"/>
+    <circle class="star" cx="479.4" cy="170.6" r="1.02" fill="#BAE6FD" style="animation-duration:3.34s;animation-delay:0.99s;"/>
+    <circle class="star" cx="670.9" cy="60.4" r="1.11" fill="#BAE6FD" style="animation-duration:5.11s;animation-delay:1.6s;"/>
+    <circle class="star" cx="275.5" cy="184.6" r="1.06" fill="#BAE6FD" style="animation-duration:2.85s;animation-delay:0.19s;"/>
+    <circle class="star" cx="148.8" cy="122.0" r="1.25" fill="#BAE6FD" style="animation-duration:3.78s;animation-delay:0.25s;"/>
+    <circle class="star" cx="463.2" cy="184.3" r="1.07" fill="#BAE6FD" style="animation-duration:5.32s;animation-delay:3.44s;"/>
+    <circle class="star" cx="35.3" cy="137.8" r="1.18" fill="#BAE6FD" style="animation-duration:4.1s;animation-delay:1.07s;"/>
+    <circle class="star" cx="763.0" cy="34.9" r="1.0" fill="#BAE6FD" style="animation-duration:3.87s;animation-delay:3.82s;"/>
+    <circle class="star" cx="1034.5" cy="60.5" r="1.05" fill="#BAE6FD" style="animation-duration:3.1s;animation-delay:3.65s;"/>
+    <circle class="star" cx="1028.3" cy="66.4" r="1.15" fill="#BAE6FD" style="animation-duration:4.31s;animation-delay:0.61s;"/>
+    <circle class="star" cx="903.5" cy="107.2" r="1.25" fill="#BAE6FD" style="animation-duration:4.08s;animation-delay:0.0s;"/>
+    <circle class="star" cx="396.7" cy="19.3" r="1.35" fill="#BAE6FD" style="animation-duration:5.06s;animation-delay:3.33s;"/>
+    <circle class="star" cx="377.5" cy="25.8" r="1.31" fill="#BAE6FD" style="animation-duration:5.25s;animation-delay:0.34s;"/>
+    <circle class="star" cx="583.8" cy="27.7" r="1.23" fill="#BAE6FD" style="animation-duration:4.74s;animation-delay:0.51s;"/>
+    <circle class="star" cx="571.4" cy="108.9" r="0.89" fill="#BAE6FD" style="animation-duration:5.04s;animation-delay:1.69s;"/>
+    <circle class="star" cx="266.8" cy="107.1" r="1.21" fill="#BAE6FD" style="animation-duration:3.16s;animation-delay:1.25s;"/>
+    <circle class="star" cx="1172.4" cy="125.8" r="1.01" fill="#BAE6FD" style="animation-duration:4.05s;animation-delay:0.48s;"/>
+    <circle class="star" cx="281.8" cy="73.1" r="1.11" fill="#BAE6FD" style="animation-duration:3.24s;animation-delay:0.88s;"/>
+    <circle class="star" cx="104.1" cy="122.7" r="0.86" fill="#BAE6FD" style="animation-duration:5.14s;animation-delay:3.44s;"/>
+    <circle class="star" cx="103.9" cy="56.2" r="1.17" fill="#BAE6FD" style="animation-duration:3.2s;animation-delay:0.53s;"/>
+    <circle class="star" cx="1103.5" cy="112.5" r="1.03" fill="#BAE6FD" style="animation-duration:4.8s;animation-delay:3.23s;"/>
+    <circle class="star" cx="242.1" cy="32.4" r="1.0" fill="#BAE6FD" style="animation-duration:3.79s;animation-delay:1.87s;"/>
+
+    <!-- Aurora Borealis -->
+    <path class="aurora-a" d="M-80,150 Q220,32 540,118 T1280,82 L1280,202 Q940,148 580,202 T-80,222 Z" fill="url(#auroraA)" filter="url(#auroraBlur)"/>
+    <path class="aurora-b" d="M-60,96 Q320,168 660,72 T1260,132 L1260,218 Q860,158 520,218 T-60,174 Z" fill="url(#auroraB)" filter="url(#auroraBlur)"/>
+
+    <!-- Layered Glacial Mountains -->
+    <polygon points="0,440 0,356 135,286 265,346 415,262 575,340 735,254 895,336 1045,274 1200,342 1200,440" fill="url(#mtnBack)"/>
+    <polyline points="0,356 135,286 265,346 415,262 575,340 735,254 895,336 1045,274 1200,342" fill="none" stroke="url(#ridgeGlow)" stroke-width="1.5"/>
+
+    <!-- Snow Caps -->
+    <polygon points="415,262 385,279 403,276 416,285 431,276 444,278" fill="#E0F2FE" opacity="0.24"/>
+    <polygon points="735,254 704,272 722,269 737,278 752,269 766,271" fill="#E0F2FE" opacity="0.28"/>
+    <polygon points="1045,274 1020,288 1036,285 1047,293 1061,285 1070,287" fill="#E0F2FE" opacity="0.20"/>
+
+    <polygon points="0,440 0,384 185,332 355,380 530,322 710,378 900,326 1085,376 1200,352 1200,440" fill="url(#mtnMid)"/>
+    <path d="M0,404 Q240,376 480,400 T960,392 T1200,404 L1200,440 L0,440 Z" fill="url(#mtnFront)"/>
+
+    <!-- Primary Snowfall Layer -->
+    <use href="#flakeS" x="695.4" y="32.5" class="s-far" opacity="0.31" style="animation-duration:20.76s;animation-delay:-1.52s;"/>
+    <use href="#flakeS" x="792.2" y="42.5" class="s-far" opacity="0.36" style="animation-duration:15.55s;animation-delay:-14.23s;"/>
+    <use href="#flakeS" x="261.8" y="425.4" class="s-far" opacity="0.24" style="animation-duration:14.49s;animation-delay:-16.13s;"/>
+    <use href="#flakeS" x="917.4" y="119.5" class="s-far" opacity="0.35" style="animation-duration:17.3s;animation-delay:-13.48s;"/>
+    <use href="#flakeS" x="487.0" y="39.4" class="s-far" opacity="0.24" style="animation-duration:17.01s;animation-delay:-13.91s;"/>
+    <use href="#flakeS" x="980.3" y="278.2" class="s-far" opacity="0.3" style="animation-duration:18.65s;animation-delay:-2.35s;"/>
+    <use href="#flakeS" x="458.0" y="148.0" class="s-far" opacity="0.22" style="animation-duration:16.83s;animation-delay:-6.62s;"/>
+    <use href="#flakeS" x="557.8" y="204.8" class="s-far" opacity="0.36" style="animation-duration:16.42s;animation-delay:-19.56s;"/>
+    <use href="#flakeS" x="23.1" y="219.6" class="s-far" opacity="0.26" style="animation-duration:15.07s;animation-delay:-19.31s;"/>
+    <use href="#flakeS" x="89.3" y="10.3" class="s-far" opacity="0.29" style="animation-duration:18.79s;animation-delay:-5.43s;"/>
+    <use href="#flakeS" x="779.2" y="174.4" class="s-far" opacity="0.28" style="animation-duration:17.49s;animation-delay:-2.48s;"/>
+    <use href="#flakeS" x="1035.1" y="283.7" class="s-far" opacity="0.24" style="animation-duration:18.78s;animation-delay:-19.88s;"/>
+    <use href="#flakeS" x="49.6" y="109.0" class="s-far" opacity="0.39" style="animation-duration:20.62s;animation-delay:-2.49s;"/>
+    <use href="#flakeS" x="151.8" y="291.1" class="s-far" opacity="0.38" style="animation-duration:19.42s;animation-delay:-3.81s;"/>
+    <use href="#flakeS" x="177.0" y="24.5" class="s-far" opacity="0.4" style="animation-duration:19.55s;animation-delay:-5.24s;"/>
+    <use href="#flakeS" x="537.1" y="384.1" class="s-far" opacity="0.4" style="animation-duration:14.98s;animation-delay:-0.86s;"/>
+    <use href="#flakeS" x="409.0" y="-31.8" class="s-far" opacity="0.29" style="animation-duration:17.84s;animation-delay:-6.22s;"/>
+    <use href="#flakeS" x="79.6" y="75.0" class="s-far" opacity="0.41" style="animation-duration:19.77s;animation-delay:-18.19s;"/>
+    <use href="#flakeS" x="306.0" y="37.4" class="s-far" opacity="0.4" style="animation-duration:14.79s;animation-delay:-0.38s;"/>
+    <use href="#flakeS" x="387.3" y="-17.6" class="s-far" opacity="0.22" style="animation-duration:18.57s;animation-delay:-2.25s;"/>
+    <use href="#flakeS" x="756.5" y="367.5" class="s-far" opacity="0.38" style="animation-duration:17.21s;animation-delay:-8.61s;"/>
+    <use href="#flakeS" x="292.5" y="72.3" class="s-far" opacity="0.33" style="animation-duration:18.62s;animation-delay:-8.95s;"/>
+    <use href="#flakeS" x="405.2" y="408.1" class="s-far" opacity="0.4" style="animation-duration:16.02s;animation-delay:-6.42s;"/>
+    <use href="#flakeS" x="483.3" y="-38.5" class="s-far" opacity="0.25" style="animation-duration:15.54s;animation-delay:-18.67s;"/>
+    <use href="#flakeS" x="153.6" y="107.3" class="s-far" opacity="0.35" style="animation-duration:16.59s;animation-delay:-11.05s;"/>
+    <use href="#flakeS" x="807.8" y="281.7" class="s-far" opacity="0.33" style="animation-duration:16.55s;animation-delay:-6.74s;"/>
+    <use href="#flakeS" x="162.0" y="210.2" class="s-far" opacity="0.37" style="animation-duration:16.23s;animation-delay:-6.48s;"/>
+    <use href="#flakeS" x="295.1" y="154.2" class="s-far" opacity="0.23" style="animation-duration:17.18s;animation-delay:-14.06s;"/>
+    <use href="#flakeS" x="70.3" y="436.4" class="s-far" opacity="0.35" style="animation-duration:19.18s;animation-delay:-11.22s;"/>
+    <use href="#flakeS" x="328.3" y="293.5" class="s-far" opacity="0.31" style="animation-duration:20.66s;animation-delay:-4.54s;"/>
+    <use href="#flakeS" x="1168.7" y="400.6" class="s-far" opacity="0.31" style="animation-duration:14.41s;animation-delay:-11.76s;"/>
+    <use href="#flakeS" x="334.4" y="245.9" class="s-far" opacity="0.39" style="animation-duration:15.0s;animation-delay:-5.06s;"/>
+    <use href="#flakeS" x="84.4" y="284.2" class="s-far" opacity="0.36" style="animation-duration:15.86s;animation-delay:-7.23s;"/>
+    <use href="#flakeS" x="1160.6" y="337.8" class="s-far" opacity="0.25" style="animation-duration:16.37s;animation-delay:-5.4s;"/>
+    <use href="#flakeS" x="851.2" y="145.1" class="s-far" opacity="0.26" style="animation-duration:15.86s;animation-delay:-15.23s;"/>
+    <use href="#flakeS" x="948.5" y="-17.4" class="s-far" opacity="0.25" style="animation-duration:15.63s;animation-delay:-16.15s;"/>
+    <use href="#flakeM" x="870.5" y="231.2" class="s-mid" opacity="0.55" style="animation-duration:11.99s;animation-delay:-1.3s;"/>
+    <use href="#flakeM" x="56.5" y="29.8" class="s-mid" opacity="0.67" style="animation-duration:11.32s;animation-delay:-3.7s;"/>
+    <use href="#flakeM" x="613.2" y="48.8" class="s-mid" opacity="0.52" style="animation-duration:11.67s;animation-delay:-0.85s;"/>
+    <use href="#flakeM" x="1106.9" y="391.3" class="s-mid" opacity="0.47" style="animation-duration:11.6s;animation-delay:-6.75s;"/>
+    <use href="#flakeM" x="141.9" y="-45.3" class="s-mid" opacity="0.68" style="animation-duration:11.75s;animation-delay:-3.73s;"/>
+    <use href="#flakeM" x="720.5" y="436.9" class="s-mid" opacity="0.45" style="animation-duration:10.81s;animation-delay:-11.26s;"/>
+    <use href="#flakeM" x="351.0" y="202.6" class="s-mid" opacity="0.5" style="animation-duration:13.44s;animation-delay:-9.14s;"/>
+    <use href="#flakeM" x="862.5" y="130.5" class="s-mid" opacity="0.65" style="animation-duration:11.51s;animation-delay:-11.03s;"/>
+    <use href="#flakeM" x="1093.2" y="316.1" class="s-mid" opacity="0.45" style="animation-duration:13.21s;animation-delay:-8.68s;"/>
+    <use href="#flakeM" x="370.6" y="388.3" class="s-mid" opacity="0.48" style="animation-duration:11.11s;animation-delay:-10.39s;"/>
+    <use href="#flakeM" x="205.2" y="156.1" class="s-mid" opacity="0.63" style="animation-duration:13.17s;animation-delay:-1.51s;"/>
+    <use href="#flakeM" x="901.2" y="30.6" class="s-mid" opacity="0.57" style="animation-duration:12.5s;animation-delay:-10.09s;"/>
+    <use href="#flakeM" x="51.4" y="385.5" class="s-mid" opacity="0.6" style="animation-duration:9.58s;animation-delay:-5.3s;"/>
+    <use href="#flakeM" x="769.3" y="279.2" class="s-mid" opacity="0.67" style="animation-duration:10.66s;animation-delay:-2.7s;"/>
+    <use href="#flakeM" x="737.7" y="429.7" class="s-mid" opacity="0.61" style="animation-duration:12.82s;animation-delay:-12.28s;"/>
+    <use href="#flakeM" x="119.6" y="268.6" class="s-mid" opacity="0.45" style="animation-duration:10.67s;animation-delay:-1.89s;"/>
+    <use href="#flakeM" x="1125.1" y="-44.0" class="s-mid" opacity="0.47" style="animation-duration:9.26s;animation-delay:-12.97s;"/>
+    <use href="#flakeM" x="1171.7" y="356.6" class="s-mid" opacity="0.61" style="animation-duration:13.13s;animation-delay:-10.58s;"/>
+    <use href="#flakeM" x="947.2" y="301.8" class="s-mid" opacity="0.62" style="animation-duration:10.21s;animation-delay:-0.38s;"/>
+    <use href="#flakeM" x="816.8" y="78.0" class="s-mid" opacity="0.57" style="animation-duration:10.79s;animation-delay:-3.15s;"/>
+    <use href="#flakeM" x="585.8" y="399.4" class="s-mid" opacity="0.45" style="animation-duration:10.89s;animation-delay:-1.83s;"/>
+    <use href="#flakeM" x="635.8" y="294.8" class="s-mid" opacity="0.51" style="animation-duration:9.05s;animation-delay:-3.95s;"/>
+    <use href="#flakeM" x="747.8" y="249.4" class="s-mid" opacity="0.5" style="animation-duration:9.61s;animation-delay:-0.73s;"/>
+    <use href="#flakeM" x="172.5" y="158.0" class="s-mid" opacity="0.63" style="animation-duration:9.29s;animation-delay:-11.68s;"/>
+    <use href="#flakeL" x="131.5" y="207.9" class="s-near" opacity="0.8" style="animation-duration:8.66s;animation-delay:-4.92s;"/>
+    <use href="#flakeL" x="984.5" y="17.3" class="s-near" opacity="0.8" style="animation-duration:6.23s;animation-delay:-1.94s;"/>
+    <use href="#flakeL" x="1010.8" y="295.4" class="s-near" opacity="0.78" style="animation-duration:7.53s;animation-delay:-0.38s;"/>
+    <use href="#flakeL" x="906.0" y="395.3" class="s-near" opacity="0.76" style="animation-duration:6.16s;animation-delay:-2.33s;"/>
+    <use href="#flakeL" x="32.8" y="63.2" class="s-near" opacity="0.75" style="animation-duration:8.15s;animation-delay:-4.24s;"/>
+    <use href="#flakeL" x="352.4" y="220.9" class="s-near" opacity="0.75" style="animation-duration:8.64s;animation-delay:-0.18s;"/>
+    <use href="#flakeL" x="869.2" y="-21.8" class="s-near" opacity="0.8" style="animation-duration:6.42s;animation-delay:-3.97s;"/>
+    <use href="#flakeL" x="156.9" y="8.6" class="s-near" opacity="0.68" style="animation-duration:7.5s;animation-delay:-6.25s;"/>
+    <use href="#flakeL" x="202.6" y="148.9" class="s-near" opacity="0.79" style="animation-duration:8.38s;animation-delay:-7.46s;"/>
+    <use href="#flakeL" x="104.9" y="60.9" class="s-near" opacity="0.71" style="animation-duration:8.01s;animation-delay:-8.94s;"/>
+
+    <!-- Top Status HUD Pill -->
+    <g transform="translate(340, 38)">
+      <rect width="520" height="32" rx="16" fill="url(#pillBg)" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1"/>
+      <circle class="pulse-dot" cx="24" cy="16" r="4.5" fill="#38BDF8" filter="url(#snowGlow)"/>
+      <text x="272" y="20.5" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">NODE: ARCTIC-ZERO  ·  ANONYMOUS  ·  WINTER MODE</text>
+    </g>
+
+    <!-- Main Brand Wordmark: SNOW -->
+    <text x="600" y="158" text-anchor="middle" fill="#F0F9FF" filter="url(#titleGlow)" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="76" font-weight="800" letter-spacing="22">SNOW</text>
+
+    <!-- Handle & Role -->
+    <text x="600" y="198" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="16.5" font-weight="600" letter-spacing="2.8">@TAUFIQLOL  //  SYSTEMS · HARDENING · AUTOMATION · AI</text>
+
+    <!-- Pure-SVG Animated Terminal Prompt Line -->
+    <g>
+      <rect x="310" y="218" width="580" height="34" rx="8" fill="#040A14" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="330" y="239.5" clip-path="url(#termTypeClip)" fill="#E0F2FE" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13.5" font-weight="500">$ whoami -&gt; snow // learning fast, shipping faster in silence</text>
+      <rect class="blink-cur" x="866" y="228" width="8" height="14" rx="1" fill="#38BDF8"/>
+    </g>
+
+    <!-- 3 Bespoke OLED Focus Pills -->
+    <g transform="translate(210, 276)">
+      <rect x="0" y="0" width="240" height="38" rx="10" fill="url(#pillBg)" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1"/>
+      <g transform="translate(22, 19)" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round">
+        <line x1="0" y1="-7" x2="0" y2="7"/>
+        <line x1="-6" y1="-3.5" x2="6" y2="3.5"/>
+        <line x1="-6" y1="3.5" x2="6" y2="-3.5"/>
+      </g>
+      <text x="132" y="23.5" text-anchor="middle" fill="#E0F2FE" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600" letter-spacing="1.2">SYSTEMS HARDENING</text>
+
+      <rect x="270" y="0" width="240" height="38" rx="10" fill="url(#pillBg)" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1"/>
+      <g transform="translate(292, 19)" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linejoin="round">
+        <polygon points="0,-7 6,-3 6,3 0,7 -6,3 -6,-3"/>
+        <circle cx="0" cy="0" r="1.8" fill="#7DD3FC"/>
+      </g>
+      <text x="402" y="23.5" text-anchor="middle" fill="#E0F2FE" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600" letter-spacing="1.2">PYTHON &amp; FASTAPI</text>
+
+      <rect x="540" y="0" width="240" height="38" rx="10" fill="url(#pillBg)" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1"/>
+      <g transform="translate(562, 19)" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="2,-7 -4,1 1,1 -2,7 4,-1 -1,-1 2,-7"/>
+      </g>
+      <text x="672" y="23.5" text-anchor="middle" fill="#E0F2FE" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600" letter-spacing="1.2">AUTOMATION &amp; AI</text>
+    </g>
+
+    <!-- Foreground Snow Depth -->
+    <use href="#flakeL" x="1096.2" y="25.0" class="s-near" opacity="0.61" style="animation-duration:8.35s;animation-delay:-4.15s;"/>
+    <use href="#flakeL" x="662.0" y="152.9" class="s-near" opacity="0.61" style="animation-duration:6.24s;animation-delay:-5.15s;"/>
+    <use href="#flakeL" x="1171.0" y="62.1" class="s-near" opacity="0.56" style="animation-duration:8.43s;animation-delay:-7.1s;"/>
+    <use href="#flakeL" x="489.9" y="63.5" class="s-near" opacity="0.57" style="animation-duration:7.29s;animation-delay:-2.41s;"/>
+    <use href="#flakeL" x="413.3" y="0.1" class="s-near" opacity="0.55" style="animation-duration:6.04s;animation-delay:-0.71s;"/>
+    <use href="#flakeL" x="591.8" y="144.7" class="s-near" opacity="0.61" style="animation-duration:6.32s;animation-delay:-6.87s;"/>
+    <use href="#flakeL" x="462.5" y="205.0" class="s-near" opacity="0.51" style="animation-duration:8.82s;animation-delay:-3.61s;"/>
+
+    <rect x="1" y="1" width="1198" height="438" rx="17" ry="17" fill="none" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="1.5"/>
+  </g>
+</svg>

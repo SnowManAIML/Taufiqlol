@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Snow Technical Stack Orbit and Matrix">
+  <defs>
+    <circle id="flakeS" r="1.2" fill="#E0F2FE"/>
+    <circle id="flakeM" r="2.0" fill="#F0F9FF"/>
+    <circle id="flakeL" r="2.8" fill="#FFFFFF"/>
+
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02040A"/>
+      <stop offset="50%" stop-color="#050C18"/>
+      <stop offset="100%" stop-color="#081326"/>
+    </linearGradient>
+
+    <clipPath id="techClip">
+      <rect x="0" y="0" width="1200" height="360" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .blink { animation: cursorBlink 1.2s steps(2, start) infinite; }
+    .s-far { animation: tFallFar linear infinite; }
+    .s-mid { animation: tFallMid linear infinite; }
+    .s-near { animation: tFallNear linear infinite; }
+    @keyframes cursorBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes tFallFar { 0% { transform: translate(0,-30px); } 100% { transform: translate(22px,390px); } }
+    @keyframes tFallMid { 0% { transform: translate(0,-30px); } 100% { transform: translate(-18px,390px); } }
+    @keyframes tFallNear { 0% { transform: translate(0,-30px); } 100% { transform: translate(15px,390px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .blink, .s-far, .s-mid, .s-near { animation: none !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#techClip)">
+    <rect width="1200" height="360" fill="url(#panelBg)"/>
+    <use href="#flakeS" x="910.3" y="212.9" class="s-far" opacity="0.21" style="animation-duration:16.87s;animation-delay:-16.04s;"/>
+    <use href="#flakeS" x="1151.9" y="123.1" class="s-far" opacity="0.19" style="animation-duration:19.96s;animation-delay:-19.28s;"/>
+    <use href="#flakeS" x="249.0" y="150.6" class="s-far" opacity="0.19" style="animation-duration:18.28s;animation-delay:-2.88s;"/>
+    <use href="#flakeS" x="1033.8" y="81.3" class="s-far" opacity="0.22" style="animation-duration:14.9s;animation-delay:-10.7s;"/>
+    <use href="#flakeS" x="844.5" y="-38.8" class="s-far" opacity="0.19" style="animation-duration:15.74s;animation-delay:-14.91s;"/>
+    <use href="#flakeS" x="1025.4" y="58.2" class="s-far" opacity="0.23" style="animation-duration:14.32s;animation-delay:-2.04s;"/>
+    <use href="#flakeS" x="918.3" y="-38.0" class="s-far" opacity="0.24" style="animation-duration:15.82s;animation-delay:-16.46s;"/>
+    <use href="#flakeS" x="158.7" y="-1.2" class="s-far" opacity="0.15" style="animation-duration:15.54s;animation-delay:-4.18s;"/>
+    <use href="#flakeS" x="1168.4" y="73.6" class="s-far" opacity="0.16" style="animation-duration:18.55s;animation-delay:-16.16s;"/>
+    <use href="#flakeS" x="1029.7" y="359.0" class="s-far" opacity="0.14" style="animation-duration:15.7s;animation-delay:-13.01s;"/>
+    <use href="#flakeS" x="240.8" y="105.0" class="s-far" opacity="0.17" style="animation-duration:17.65s;animation-delay:-8.54s;"/>
+    <use href="#flakeS" x="197.9" y="176.1" class="s-far" opacity="0.25" style="animation-duration:16.44s;animation-delay:-13.1s;"/>
+    <use href="#flakeS" x="702.6" y="-47.7" class="s-far" opacity="0.18" style="animation-duration:20.7s;animation-delay:-0.61s;"/>
+    <use href="#flakeS" x="1164.1" y="-10.5" class="s-far" opacity="0.23" style="animation-duration:20.43s;animation-delay:-16.62s;"/>
+    <use href="#flakeS" x="808.6" y="342.8" class="s-far" opacity="0.24" style="animation-duration:16.12s;animation-delay:-6.92s;"/>
+    <use href="#flakeS" x="163.5" y="22.6" class="s-far" opacity="0.14" style="animation-duration:17.9s;animation-delay:-17.33s;"/>
+    <use href="#flakeM" x="30.3" y="89.6" class="s-mid" opacity="0.35" style="animation-duration:11.92s;animation-delay:-6.94s;"/>
+    <use href="#flakeM" x="43.0" y="-12.1" class="s-mid" opacity="0.26" style="animation-duration:11.54s;animation-delay:-10.96s;"/>
+    <use href="#flakeM" x="84.5" y="215.9" class="s-mid" opacity="0.26" style="animation-duration:13.32s;animation-delay:-6.55s;"/>
+    <use href="#flakeM" x="241.1" y="228.1" class="s-mid" opacity="0.33" style="animation-duration:12.57s;animation-delay:-10.32s;"/>
+    <use href="#flakeM" x="54.7" y="169.7" class="s-mid" opacity="0.37" style="animation-duration:12.4s;animation-delay:-6.51s;"/>
+    <use href="#flakeM" x="287.5" y="221.7" class="s-mid" opacity="0.27" style="animation-duration:11.12s;animation-delay:-5.15s;"/>
+    <use href="#flakeM" x="545.8" y="202.7" class="s-mid" opacity="0.26" style="animation-duration:10.05s;animation-delay:-5.8s;"/>
+    <use href="#flakeM" x="503.5" y="335.7" class="s-mid" opacity="0.39" style="animation-duration:11.91s;animation-delay:-6.42s;"/>
+    <use href="#flakeM" x="827.7" y="156.7" class="s-mid" opacity="0.34" style="animation-duration:10.69s;animation-delay:-1.64s;"/>
+    <use href="#flakeM" x="585.4" y="99.8" class="s-mid" opacity="0.35" style="animation-duration:9.69s;animation-delay:-10.52s;"/>
+    <use href="#flakeL" x="643.4" y="266.7" class="s-near" opacity="0.44" style="animation-duration:7.35s;animation-delay:-5.54s;"/>
+    <use href="#flakeL" x="310.5" y="344.1" class="s-near" opacity="0.44" style="animation-duration:7.91s;animation-delay:-6.29s;"/>
+    <use href="#flakeL" x="996.7" y="339.7" class="s-near" opacity="0.47" style="animation-duration:8.1s;animation-delay:-1.1s;"/>
+    <use href="#flakeL" x="445.6" y="119.0" class="s-near" opacity="0.45" style="animation-duration:7.4s;animation-delay:-8.53s;"/>
+
+    <!-- Header bar -->
+    <text x="34" y="40" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',monospace" font-size="14" font-weight="700" letter-spacing="2.2">ARCTIC TELEMETRY // STACK CONSTELLATION</text>
+    <rect class="blink" x="454" y="27" width="8" height="15" rx="1" fill="#38BDF8"/>
+
+    <rect x="978" y="20" width="190" height="28" rx="14" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1073" y="38" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11" font-weight="600" letter-spacing="1.4">4 ACTIVE MODULES</text>
+    <line x1="32" y1="56" x2="1168" y2="56" stroke="#1E3A5F" stroke-width="1"/>
+
+    <!-- LEFT: COUNTER-ROTATING ORBITAL CORE -->
+    <g>
+      <rect x="32" y="74" width="340" height="258" rx="14" fill="#050C18" stroke="#1E3A5F" stroke-width="1"/>
+
+      <!-- Outer Orbit (Clockwise SMIL) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 202 198" to="360 202 198" dur="28s" repeatCount="indefinite"/>
+        <circle cx="202" cy="198" r="96" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 8"/>
+        <circle cx="202" cy="102" r="5.5" fill="#38BDF8"/>
+        <circle cx="298" cy="198" r="4.5" fill="#2DD4BF"/>
+        <circle cx="202" cy="294" r="5" fill="#818CF8"/>
+        <circle cx="106" cy="198" r="4.5" fill="#7DD3FC"/>
+      </g>
+
+      <!-- Inner Orbit (Counter-Clockwise SMIL) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 202 198" to="0 202 198" dur="18s" repeatCount="indefinite"/>
+        <circle cx="202" cy="198" r="60" fill="none" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 6"/>
+        <circle cx="244" cy="156" r="4" fill="#F0F9FF"/>
+        <circle cx="160" cy="240" r="4" fill="#38BDF8"/>
+      </g>
+
+      <!-- Core Badge -->
+      <circle cx="202" cy="198" r="30" fill="#0A182E" stroke="#38BDF8" stroke-width="1.6"/>
+      <text x="202" y="202" text-anchor="middle" fill="#F0F9FF" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="700" letter-spacing="1.5">SNOW</text>
+      <text x="202" y="318" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10.5" letter-spacing="1.6">ORBITAL CORE // ACTIVE</text>
+    </g>
+
+    <!-- RIGHT: 2x2 MODULAR BENTO GRID -->
+    
+    <g>
+      <rect x="396" y="74" width="376" height="122" rx="12" fill="#060E1C" fill-opacity="0.93" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="412" y1="74" x2="508" y2="74" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="418" cy="100" r="4" fill="#38BDF8"/>
+      <text x="432" y="104" fill="#F8FAFC" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">LANGUAGES &amp; SCRIPTING</text>
+      <rect x="414" y="126" width="76" height="26" rx="7" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><text x="452.0" y="142.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Python</text><rect x="498" y="126" width="104" height="26" rx="7" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><text x="550.0" y="142.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">PowerShell</text><rect x="610" y="126" width="76" height="26" rx="7" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><text x="648.0" y="142.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Bash</text><rect x="414" y="160" width="76" height="26" rx="7" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><text x="452.0" y="176.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">SQL</text><rect x="498" y="160" width="88" height="26" rx="7" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><text x="542.0" y="176.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Makefile</text><rect x="594" y="160" width="88" height="26" rx="7" fill="#0A1628" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><text x="638.0" y="176.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Markdown</text>
+    </g>
+    <g>
+      <rect x="792" y="74" width="376" height="122" rx="12" fill="#060E1C" fill-opacity="0.93" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="808" y1="74" x2="904" y2="74" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="814" cy="100" r="4" fill="#7DD3FC"/>
+      <text x="828" y="104" fill="#F8FAFC" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">BACKEND &amp; DATA</text>
+      <rect x="810" y="126" width="80" height="26" rx="7" fill="#0A1628" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1"/><text x="850.0" y="142.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">FastAPI</text><rect x="898" y="126" width="76" height="26" rx="7" fill="#0A1628" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1"/><text x="936.0" y="142.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">SQLite</text><rect x="982" y="126" width="88" height="26" rx="7" fill="#0A1628" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1"/><text x="1026.0" y="142.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Rich CLI</text><rect x="810" y="160" width="96" height="26" rx="7" fill="#0A1628" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1"/><text x="858.0" y="176.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">REST APIs</text><rect x="914" y="160" width="88" height="26" rx="7" fill="#0A1628" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1"/><text x="958.0" y="176.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Async IO</text>
+    </g>
+    <g>
+      <rect x="396" y="210" width="376" height="122" rx="12" fill="#060E1C" fill-opacity="0.93" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="412" y1="210" x2="508" y2="210" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="418" cy="236" r="4" fill="#2DD4BF"/>
+      <text x="432" y="240" fill="#F8FAFC" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">SYSTEMS &amp; SECURITY</text>
+      <rect x="414" y="262" width="144" height="26" rx="7" fill="#0A1628" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="1"/><text x="486.0" y="278.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Win11 Hardening</text><rect x="566" y="262" width="152" height="26" rx="7" fill="#0A1628" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="1"/><text x="642.0" y="278.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Adaptive Defense</text><rect x="414" y="296" width="120" height="26" rx="7" fill="#0A1628" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="1"/><text x="474.0" y="312.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">WSL2 / Linux</text><rect x="542" y="296" width="120" height="26" rx="7" fill="#0A1628" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="1"/><text x="602.0" y="312.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Self-Healing</text>
+    </g>
+    <g>
+      <rect x="792" y="210" width="376" height="122" rx="12" fill="#060E1C" fill-opacity="0.93" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="808" y1="210" x2="904" y2="210" stroke="#818CF8" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="814" cy="236" r="4" fill="#818CF8"/>
+      <text x="828" y="240" fill="#F8FAFC" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">AI &amp; AUTOMATION</text>
+      <rect x="810" y="262" width="136" height="26" rx="7" fill="#0A1628" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1"/><text x="878.0" y="278.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">GitHub Actions</text><rect x="954" y="262" width="104" height="26" rx="7" fill="#0A1628" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1"/><text x="1006.0" y="278.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">Local LLMs</text><rect x="810" y="296" width="120" height="26" rx="7" fill="#0A1628" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1"/><text x="870.0" y="312.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">ML Pipelines</text><rect x="938" y="296" width="120" height="26" rx="7" fill="#0A1628" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1"/><text x="998.0" y="312.5" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11.5" font-weight="500">FOSS Tooling</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="358" rx="15" ry="15" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Snow Winter Horizon Footer">
+  <defs>
+    <circle id="flakeS" r="1.2" fill="#E0F2FE"/>
+    <circle id="flakeM" r="2.0" fill="#F0F9FF"/>
+    <circle id="flakeL" r="2.8" fill="#FFFFFF" filter="url(#snowGlow)"/>
+
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#02040A"/>
+      <stop offset="100%" stop-color="#08162B"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="snowGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="footGlow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.22  0 0 0 0 0.74  0 0 0 0 0.97  0 0 0 0.45 0" in="b" result="ice"/>
+      <feMerge><feMergeNode in="ice"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="176" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .wave-a { animation: waveSlide 12s ease-in-out infinite alternate; }
+    .s-far { animation: fFallFar linear infinite; }
+    .s-mid { animation: fFallMid linear infinite; }
+    .s-near { animation: fFallNear linear infinite; }
+    @keyframes waveSlide { 0% { transform: translateX(-25px); } 100% { transform: translateX(25px); } }
+    @keyframes fFallFar { 0% { transform: translate(0,-20px); } 100% { transform: translate(16px,200px); } }
+    @keyframes fFallMid { 0% { transform: translate(0,-20px); } 100% { transform: translate(-14px,200px); } }
+    @keyframes fFallNear { 0% { transform: translate(0,-20px); } 100% { transform: translate(12px,200px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .wave-a, .s-far, .s-mid, .s-near { animation: none !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="176" fill="url(#footBg)"/>
+
+    <path class="wave-a" d="M-60,136 Q180,108 420,136 T900,130 T1260,138 L1260,185 L-60,185 Z" fill="url(#waveGrad)"/>
+    <path d="M0,152 Q300,136 600,152 T1200,148 L1200,176 L0,176 Z" fill="#030712" opacity="0.88"/>
+
+    <use href="#flakeS" x="49.2" y="169.7" class="s-far" opacity="0.35" style="animation-duration:15.36s;animation-delay:-0.11s;"/>
+    <use href="#flakeS" x="316.2" y="78.1" class="s-far" opacity="0.32" style="animation-duration:16.79s;animation-delay:-11.81s;"/>
+    <use href="#flakeS" x="985.4" y="25.5" class="s-far" opacity="0.29" style="animation-duration:17.81s;animation-delay:-6.28s;"/>
+    <use href="#flakeS" x="154.8" y="52.8" class="s-far" opacity="0.33" style="animation-duration:17.45s;animation-delay:-1.52s;"/>
+    <use href="#flakeS" x="805.6" y="30.3" class="s-far" opacity="0.25" style="animation-duration:20.57s;animation-delay:-15.42s;"/>
+    <use href="#flakeS" x="196.6" y="92.8" class="s-far" opacity="0.33" style="animation-duration:19.57s;animation-delay:-5.96s;"/>
+    <use href="#flakeS" x="838.1" y="105.8" class="s-far" opacity="0.36" style="animation-duration:15.76s;animation-delay:-0.83s;"/>
+    <use href="#flakeS" x="873.6" y="175.4" class="s-far" opacity="0.32" style="animation-duration:20.18s;animation-delay:-2.45s;"/>
+    <use href="#flakeS" x="966.7" y="113.5" class="s-far" opacity="0.25" style="animation-duration:14.89s;animation-delay:-3.25s;"/>
+    <use href="#flakeS" x="769.0" y="155.6" class="s-far" opacity="0.28" style="animation-duration:17.45s;animation-delay:-14.59s;"/>
+    <use href="#flakeS" x="1041.9" y="143.8" class="s-far" opacity="0.33" style="animation-duration:20.96s;animation-delay:-1.84s;"/>
+    <use href="#flakeS" x="582.2" y="10.6" class="s-far" opacity="0.35" style="animation-duration:20.53s;animation-delay:-19.23s;"/>
+    <use href="#flakeS" x="763.8" y="21.4" class="s-far" opacity="0.2" style="animation-duration:15.16s;animation-delay:-5.66s;"/>
+    <use href="#flakeS" x="518.9" y="-4.8" class="s-far" opacity="0.3" style="animation-duration:14.94s;animation-delay:-14.97s;"/>
+    <use href="#flakeS" x="43.7" y="146.4" class="s-far" opacity="0.31" style="animation-duration:18.41s;animation-delay:-14.83s;"/>
+    <use href="#flakeS" x="86.1" y="24.9" class="s-far" opacity="0.3" style="animation-duration:17.53s;animation-delay:-2.92s;"/>
+    <use href="#flakeS" x="58.8" y="167.7" class="s-far" opacity="0.29" style="animation-duration:15.08s;animation-delay:-16.31s;"/>
+    <use href="#flakeS" x="94.8" y="56.8" class="s-far" opacity="0.25" style="animation-duration:15.48s;animation-delay:-10.99s;"/>
+    <use href="#flakeM" x="507.0" y="42.4" class="s-mid" opacity="0.46" style="animation-duration:11.16s;animation-delay:-4.46s;"/>
+    <use href="#flakeM" x="633.9" y="33.6" class="s-mid" opacity="0.47" style="animation-duration:10.79s;animation-delay:-11.99s;"/>
+    <use href="#flakeM" x="604.9" y="5.9" class="s-mid" opacity="0.48" style="animation-duration:10.43s;animation-delay:-5.77s;"/>
+    <use href="#flakeM" x="754.1" y="25.4" class="s-mid" opacity="0.57" style="animation-duration:12.69s;animation-delay:-11.06s;"/>
+    <use href="#flakeM" x="412.1" y="28.2" class="s-mid" opacity="0.52" style="animation-duration:10.51s;animation-delay:-0.69s;"/>
+    <use href="#flakeM" x="1121.7" y="174.2" class="s-mid" opacity="0.38" style="animation-duration:11.09s;animation-delay:-2.56s;"/>
+    <use href="#flakeM" x="967.8" y="25.4" class="s-mid" opacity="0.48" style="animation-duration:10.5s;animation-delay:-4.28s;"/>
+    <use href="#flakeM" x="660.9" y="38.4" class="s-mid" opacity="0.38" style="animation-duration:10.77s;animation-delay:-1.04s;"/>
+    <use href="#flakeM" x="36.3" y="103.9" class="s-mid" opacity="0.43" style="animation-duration:9.37s;animation-delay:-9.67s;"/>
+    <use href="#flakeM" x="42.8" y="52.5" class="s-mid" opacity="0.38" style="animation-duration:13.38s;animation-delay:-1.82s;"/>
+    <use href="#flakeM" x="1175.1" y="156.3" class="s-mid" opacity="0.44" style="animation-duration:12.86s;animation-delay:-10.69s;"/>
+    <use href="#flakeM" x="200.7" y="122.9" class="s-mid" opacity="0.58" style="animation-duration:12.23s;animation-delay:-9.41s;"/>
+    <use href="#flakeL" x="864.6" y="118.1" class="s-near" opacity="0.64" style="animation-duration:7.27s;animation-delay:-1.29s;"/>
+    <use href="#flakeL" x="924.8" y="158.6" class="s-near" opacity="0.6" style="animation-duration:6.21s;animation-delay:-8.57s;"/>
+    <use href="#flakeL" x="1091.5" y="40.2" class="s-near" opacity="0.64" style="animation-duration:7.13s;animation-delay:-4.0s;"/>
+    <use href="#flakeL" x="541.2" y="139.3" class="s-near" opacity="0.58" style="animation-duration:7.39s;animation-delay:-2.11s;"/>
+    <use href="#flakeL" x="890.8" y="67.8" class="s-near" opacity="0.69" style="animation-duration:7.52s;animation-delay:-7.79s;"/>
+    <use href="#flakeL" x="184.1" y="128.2" class="s-near" opacity="0.7" style="animation-duration:7.56s;animation-delay:-8.9s;"/>
+
+    <g transform="translate(600, 38)" stroke="#7DD3FC" stroke-width="1.6" stroke-linecap="round">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+      <circle cx="0" cy="0" r="2.2" fill="#E0F2FE" stroke="none"/>
+    </g>
+
+    <text x="600" y="86" text-anchor="middle" fill="#F0F9FF" filter="url(#footGlow)" font-family="'Inter','Segoe UI',sans-serif" font-size="22" font-weight="800" letter-spacing="3.5">BUILD IN SILENCE. SHIP IN THE COLD.</text>
+    <text x="600" y="114" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12.5" letter-spacing="2.2">SNOW  ·  @TAUFIQLOL  ·  ARCTIC OLED EDITION</text>
+
+    <rect x="1" y="1" width="1198" height="174" rx="15" ry="15" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="1.5"/>
+  </g>
+</svg>

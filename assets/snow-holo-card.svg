@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Snow Anonymous Radar and Holographic Terminal Dossier">
+  <defs>
+    <circle id="flakeS" r="1.2" fill="#E0F2FE"/>
+    <circle id="flakeM" r="2.0" fill="#F0F9FF"/>
+    <circle id="flakeL" r="2.8" fill="#FFFFFF"/>
+
+    <linearGradient id="cardPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02040A"/>
+      <stop offset="100%" stop-color="#071224"/>
+    </linearGradient>
+
+    <radialGradient id="globeGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#0C2644" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#050E1E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#02040A" stop-opacity="1"/>
+    </radialGradient>
+
+    <linearGradient id="radarWedge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="holoSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#E0F2FE" stop-opacity="0.09"/>
+      <stop offset="52%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="holoClip">
+      <rect x="0" y="0" width="1200" height="280" rx="16" ry="16"/>
+    </clipPath>
+
+    <clipPath id="globeClip">
+      <circle cx="190" cy="140" r="102"/>
+    </clipPath>
+
+    <clipPath id="rightCardClip">
+      <rect x="380" y="20" width="796" height="240" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .s-far { animation: gFallA linear infinite; }
+    .s-mid { animation: gFallB linear infinite; }
+    .s-near { animation: gFallC linear infinite; }
+    .sheen { animation: sheenSlide 7.5s ease-in-out infinite; }
+    @keyframes gFallA { 0% { transform: translate(0,-20px); } 100% { transform: translate(12px,260px); } }
+    @keyframes gFallB { 0% { transform: translate(0,-20px); } 100% { transform: translate(-10px,260px); } }
+    @keyframes gFallC { 0% { transform: translate(0,-20px); } 100% { transform: translate(8px,260px); } }
+    @keyframes sheenSlide {
+      0% { transform: translateX(-900px); }
+      45% { transform: translateX(950px); }
+      100% { transform: translateX(950px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .s-far, .s-mid, .s-near, .sheen { animation: none !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#holoClip)">
+    <rect width="1200" height="280" fill="url(#cardPanel)"/>
+
+    <!-- LEFT: ARCTIC PULSE RADAR SNOW GLOBE -->
+    <g>
+      <circle cx="190" cy="140" r="102" fill="url(#globeGrad)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+
+      <!-- Clipped snowfall & radar inside globe -->
+      <g clip-path="url(#globeClip)">
+        <g transform="translate(20, 10)">
+          <use href="#flakeS" x="59.3" y="213.4" class="s-far" opacity="0.25" style="animation-duration:15.96s;animation-delay:-5.97s;"/>
+    <use href="#flakeS" x="263.2" y="153.7" class="s-far" opacity="0.36" style="animation-duration:14.42s;animation-delay:-0.82s;"/>
+    <use href="#flakeS" x="139.8" y="121.1" class="s-far" opacity="0.35" style="animation-duration:19.05s;animation-delay:-5.07s;"/>
+    <use href="#flakeS" x="317.9" y="239.9" class="s-far" opacity="0.25" style="animation-duration:15.74s;animation-delay:-19.6s;"/>
+    <use href="#flakeS" x="79.3" y="189.2" class="s-far" opacity="0.36" style="animation-duration:19.4s;animation-delay:-0.46s;"/>
+    <use href="#flakeS" x="257.5" y="257.4" class="s-far" opacity="0.35" style="animation-duration:19.19s;animation-delay:-12.36s;"/>
+    <use href="#flakeS" x="271.8" y="54.3" class="s-far" opacity="0.21" style="animation-duration:15.73s;animation-delay:-16.3s;"/>
+    <use href="#flakeS" x="242.9" y="259.2" class="s-far" opacity="0.37" style="animation-duration:19.63s;animation-delay:-8.38s;"/>
+    <use href="#flakeS" x="139.2" y="72.5" class="s-far" opacity="0.32" style="animation-duration:14.05s;animation-delay:-16.59s;"/>
+    <use href="#flakeS" x="144.4" y="250.6" class="s-far" opacity="0.35" style="animation-duration:14.07s;animation-delay:-2.61s;"/>
+    <use href="#flakeS" x="209.3" y="146.3" class="s-far" opacity="0.27" style="animation-duration:18.48s;animation-delay:-18.62s;"/>
+    <use href="#flakeS" x="315.8" y="112.2" class="s-far" opacity="0.22" style="animation-duration:14.79s;animation-delay:-11.05s;"/>
+    <use href="#flakeM" x="225.7" y="62.4" class="s-mid" opacity="0.52" style="animation-duration:13.41s;animation-delay:-0.89s;"/>
+    <use href="#flakeM" x="56.4" y="110.1" class="s-mid" opacity="0.46" style="animation-duration:12.51s;animation-delay:-11.46s;"/>
+    <use href="#flakeM" x="132.9" y="202.1" class="s-mid" opacity="0.59" style="animation-duration:9.81s;animation-delay:-9.35s;"/>
+    <use href="#flakeM" x="99.4" y="177.2" class="s-mid" opacity="0.43" style="animation-duration:9.32s;animation-delay:-6.68s;"/>
+    <use href="#flakeM" x="184.4" y="13.2" class="s-mid" opacity="0.56" style="animation-duration:9.5s;animation-delay:-1.11s;"/>
+    <use href="#flakeM" x="175.4" y="-22.2" class="s-mid" opacity="0.58" style="animation-duration:11.17s;animation-delay:-12.99s;"/>
+    <use href="#flakeM" x="169.7" y="0.7" class="s-mid" opacity="0.61" style="animation-duration:10.99s;animation-delay:-2.03s;"/>
+    <use href="#flakeM" x="171.3" y="152.7" class="s-mid" opacity="0.5" style="animation-duration:10.69s;animation-delay:-3.45s;"/>
+    <use href="#flakeL" x="292.5" y="148.7" class="s-near" opacity="0.73" style="animation-duration:6.39s;animation-delay:-5.51s;"/>
+    <use href="#flakeL" x="62.7" y="138.8" class="s-near" opacity="0.66" style="animation-duration:7.97s;animation-delay:-7.38s;"/>
+    <use href="#flakeL" x="72.7" y="-26.2" class="s-near" opacity="0.62" style="animation-duration:7.39s;animation-delay:-8.9s;"/>
+    <use href="#flakeL" x="174.5" y="117.6" class="s-near" opacity="0.66" style="animation-duration:6.93s;animation-delay:-6.45s;"/>
+        </g>
+
+        <!-- Crosshairs -->
+        <line x1="88" y1="140" x2="292" y2="140" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+        <line x1="190" y1="38" x2="190" y2="242" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+
+        <!-- Static range rings -->
+        <circle cx="190" cy="140" r="34" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+        <circle cx="190" cy="140" r="68" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"/>
+
+        <!-- Expanding SMIL Pulse Rings -->
+        <circle cx="190" cy="140" r="10" fill="none" stroke="#38BDF8" stroke-width="1.5">
+          <animate attributeName="r" values="10;98" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.85;0" dur="3.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="190" cy="140" r="10" fill="none" stroke="#7DD3FC" stroke-width="1.2">
+          <animate attributeName="r" values="10;98" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Rotating Radar Sweep -->
+        <path d="M190,140 L190,38 A102,102 0 0,1 278,89 Z" fill="url(#radarWedge)">
+          <animateTransform attributeName="transform" type="rotate" from="0 190 140" to="360 190 140" dur="7s" repeatCount="indefinite"/>
+        </path>
+
+        <!-- Center Snowflake Emblem -->
+        <g transform="translate(190, 140)" stroke="#F0F9FF" stroke-width="1.8" stroke-linecap="round">
+          <line x1="0" y1="-12" x2="0" y2="12"/>
+          <line x1="-10.4" y1="-6" x2="10.4" y2="6"/>
+          <line x1="-10.4" y1="6" x2="10.4" y2="-6"/>
+          <circle cx="0" cy="0" r="3.5" fill="#38BDF8" stroke="none"/>
+        </g>
+
+        <!-- Glass dome specular arc -->
+        <path d="M118,88 A84,84 0 0,1 232,66" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+      </g>
+
+      <text x="190" y="262" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11" font-weight="600" letter-spacing="2">ARCTIC NODE // 0x5N0W</text>
+    </g>
+
+    <!-- RIGHT: HOLOGRAPHIC TERMINAL DOSSIER -->
+    <g>
+      <rect x="380" y="20" width="796" height="240" rx="14" fill="#050C18" stroke="#1E3A5F" stroke-width="1.2"/>
+
+      <!-- Holographic sweeping light -->
+      <g clip-path="url(#rightCardClip)">
+        <polygon class="sheen" points="320,0 500,0 420,280 240,280" fill="url(#holoSheen)"/>
+      </g>
+
+      <!-- Terminal Window Chrome -->
+      <circle cx="406" cy="42" r="5" fill="#38BDF8" opacity="0.85"/>
+      <circle cx="424" cy="42" r="5" fill="#7DD3FC" opacity="0.55"/>
+      <circle cx="442" cy="42" r="5" fill="#1E3A5F"/>
+      <text x="464" y="46" fill="#94A3B8" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600" letter-spacing="1.2">snow@arctic-zero ~ $ neofetch --anonymous</text>
+      <line x1="380" y1="60" x2="1176" y2="60" stroke="#1E3A5F" stroke-width="1"/>
+
+      <!-- Key-Value Dossier Rows -->
+      <g font-family="'JetBrains Mono','Fira Code',monospace" font-size="13.5">
+        <text x="406" y="92" fill="#38BDF8" font-weight="700">ALIAS</text>
+        <text x="530" y="92" fill="#64748B">::</text>
+        <text x="560" y="92" fill="#F0F9FF" font-weight="600">Snow  (@Taufiqlol)</text>
+
+        <text x="406" y="120" fill="#38BDF8" font-weight="700">IDENTITY</text>
+        <text x="530" y="120" fill="#64748B">::</text>
+        <text x="560" y="120" fill="#CBD5E1">Pseudonymous Builder · Zero-PII Public Presence</text>
+
+        <text x="406" y="148" fill="#38BDF8" font-weight="700">OS LAB</text>
+        <text x="530" y="148" fill="#64748B">::</text>
+        <text x="560" y="148" fill="#CBD5E1">Windows 11 Adaptive Hardening &amp; Self-Healing Defense</text>
+
+        <text x="406" y="176" fill="#38BDF8" font-weight="700">BACKEND</text>
+        <text x="530" y="176" fill="#64748B">::</text>
+        <text x="560" y="176" fill="#CBD5E1">Python · FastAPI · SQLite · Rich CLI · Automation</text>
+
+        <text x="406" y="204" fill="#38BDF8" font-weight="700">FRONTIER</text>
+        <text x="530" y="204" fill="#64748B">::</text>
+        <text x="560" y="204" fill="#CBD5E1">Local-First AI Pipelines · Scalable Open-Source Tools</text>
+
+        <text x="406" y="232" fill="#2DD4BF" font-weight="700">ETHOS</text>
+        <text x="530" y="232" fill="#64748B">::</text>
+        <text x="560" y="232" fill="#E0F2FE" font-weight="600">"Signal over noise. Build quietly in the cold."</text>
+      </g>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="278" rx="15" ry="15" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="1.5"/>
+  </g>
+</svg>
